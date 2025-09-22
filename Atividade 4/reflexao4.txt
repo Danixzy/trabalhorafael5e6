@@ -1,0 +1,5 @@
+Pergunta 1:
+Um array é uma coleção de elementos homogêneos do mesmo tipo, acessados por índices. Já um registro/objeto pode reunir dados de tipos diferentes em uma mesma estrutura, acessados por nomes de campos/atributos.
+
+Pergunta 2:
+Arrays são mais adequados para armazenar listas de elementos do mesmo tipo e tamanho conhecido. Structs ou classes são ideais quando se deseja representar entidades mais complexas, com diferentes tipos de dados e comportamentos associados.

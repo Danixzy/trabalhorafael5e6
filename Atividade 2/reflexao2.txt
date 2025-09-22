@@ -1,0 +1,5 @@
+Pergunta 1:
+A variável a sempre reinicia do zero porque é automática, sendo criada e destruída a cada chamada da função. Já b acumula valores porque é estática, mantendo seu valor entre as chamadas durante toda a execução do programa.
+
+Pergunta 2:
+Isso mostra que o tempo de vida da variável automática é limitado ao bloco/função em que é criada, enquanto a variável estática permanece ativa durante toda a execução do programa, mesmo que seu escopo continue restrito à função.

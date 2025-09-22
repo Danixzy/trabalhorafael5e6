@@ -1,0 +1,5 @@
+Pergunta 1:
+O valor impresso depende do local de definição da função (escopo léxico), e não do local de chamada.
+
+Pergunta 2:
+Tanto Python quanto JavaScript utilizam escopo estático (léxico), ou seja, o valor da variável é resolvido de acordo com onde a função foi definida no código, não de onde foi chamada.

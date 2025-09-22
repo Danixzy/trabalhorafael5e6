@@ -1,0 +1,5 @@
+Pergunta 1:
+O Java não permite porque utiliza tipagem estática, em que o tipo da variável é definido em tempo de compilação e não pode ser alterado. O Python permite porque usa tipagem dinâmica, em que o tipo da variável pode mudar em tempo de execução.
+
+Pergunta 2:
+A tipagem estática oferece maior segurança e desempenho, evitando erros de tipo antes da execução. Já a tipagem dinâmica oferece flexibilidade e simplicidade, mas pode gerar erros apenas em tempo de execução.
